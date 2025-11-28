@@ -1,4 +1,4 @@
-# flutter_clinica_veterinaria_app
+# flutter_clinica_odontologica
 
 A new Flutter project.
 

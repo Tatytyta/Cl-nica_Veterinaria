@@ -1,6 +1,6 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
-        android:label="flutter_clinica_veterinaria_app"
+        android:label="flutter_clinica_odontologica"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

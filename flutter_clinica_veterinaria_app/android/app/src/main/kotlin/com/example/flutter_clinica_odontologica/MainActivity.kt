@@ -1,4 +1,4 @@
-package com.example.flutter_clinica_veterinaria_app
+package com.example.flutter_clinica_odontologica
 
 import io.flutter.embedding.android.FlutterActivity
 
